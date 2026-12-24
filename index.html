@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chris Kang | Medical Image Analysis, NeuroAI & Complex Systems</title>
-    <meta name="description" content="Academic website of Chris Kang, a postdoctoral fellow researching medical image analysis, NeuroAI, complex systems, and computational neuroscience.">
+    <meta name="description" content="Chris Kang's research and publications in medical image analysis, computational pathology, oncology, NeuroAI, complex systems, and computational neuroscience.">
     <link rel="canonical" href="https://ckchmod.github.io/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Chris Kang | Medical Image Analysis, NeuroAI & Complex Systems">
@@ -167,15 +167,29 @@
 
     <section id="education">
         <h2>Education</h2>
-         <div class="education-item">
+        <div class="education-item">
             <div class="education-details">
-                <h4>Alberta Innovates & Vascular Training (VAST) Postdoctoral Fellow</h4>
+                <h4>Vascular Training (VAST) Postdoctoral Fellow</h4>
+            </div>
+            <div class="education-dates">
+                <div class="education-date">2025&ndash;26 cohort</div>
+            </div>
+        </div>
+        <div class="education-item">
+            <div class="education-details">
+                <h4>Alberta Innovates Postdoctoral Fellow</h4>
+            </div>
+            <div class="education-dates">
+                <div class="education-date">June 2023 - July 2025</div>
+            </div>
+        </div>
+        <div class="education-item">
+            <div class="education-details">
                 <h4>Eyes High Postdoctoral Fellow</h4>
                 <p>Medical Image Processing and Machine Learning Laboratory, University of Calgary</p>
                 <p>Advisor: Dr. Nils D. Forkert</p>
             </div>
             <div class="education-dates">
-                <div class="education-date">June 2023 - Current</div>
                 <div class="education-date">March 2023 - June 2023</div>
             </div>
         </div>
@@ -214,7 +228,7 @@
         <ul>
             <li><i>Systems Biology</i>: Mathematical modeling of emergent behaviors in <a href="#pub-emergence-diversity"><b>gene regulatory networks</b></a> as <a href="#pub-emergent-criticality"><b>coupled Boolean networks</b></a>.</li>
             <li><i>Energy-Based Neural Networks for NeuroAI</i>: Implementing the <a href="#conf-associative-memory"><b>modern Hopfield network</b></a> architecture within vision CNN models to improve robustness and associative memory.</li>
-            <li><i>Medical Image Analysis</i>: Developing deep learning frameworks for multimodal neuroimaging segmentation and <a href="#pub-foundation-models"><b>foundation models for brain MRI analysis</b></a>.</li>
+            <li><i>Medical Image Analysis</i>: Developing deep learning methods for multimodal neuroimaging segmentation and <a href="#pub-foundation-models"><b>foundation models for brain MRI analysis</b></a>. My work in computational pathology and oncology includes detecting cervical cells in Pap smears and predicting HER2 status from brain MRI.</li>
         </ul>
     </section>
 
@@ -301,8 +315,8 @@
                         const year = item.year || 'N/A';
                         const journal = item.journal || 'No Journal';
                         const pages = item.pages ? `, ${item.pages}` : '';
-                        // Use titleHtml which might be a link or plain text
-                        p.innerHTML = `${authorsHtml} (${year}). ${titleHtml}. <i>${journal}</i>${pages}.`;
+                        const titlePunctuation = /[.?!]$/.test(title) ? '' : '.';
+                        p.innerHTML = `${authorsHtml} (${year}). ${titleHtml}${titlePunctuation} <i>${journal}</i>${pages}.`;
                         if (isFirstAuthor) {
                             div.classList.add('publication-featured');
                         }

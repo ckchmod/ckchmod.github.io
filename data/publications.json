@@ -1,6 +1,26 @@
 {
   "publications": [
     {
+      "featured": true,
+      "first_author": true,
+      "authors": "C. Kang, S. Early, V. Vigneshwaran, K. Amador, M. Khazaei, H. Gillett, R. Y. Tsang, N. D. Forkert",
+      "year": "2026",
+      "title": "What Is the Status of AI-Assisted Tools in Canadian Oncology Workflows?",
+      "journal": "Journal of Medical Internet Research",
+      "pages": "28, e94994",
+      "url": "https://www.jmir.org/2026/1/e94994/"
+    },
+    {
+      "featured": false,
+      "first_author": false,
+      "authors": "S. Early, C. Kang, V. Vigneshwaran, K. Amador, R. Y. Tsang, N. D. Forkert",
+      "year": "2026",
+      "title": "Deep Learning-Based Prediction of HER2 Status from Whole-Brain MRI in Breast Cancer Brain Metastases",
+      "journal": "arXiv preprint arXiv:2610.32774",
+      "pages": "",
+      "url": "https://arxiv.org/abs/2610.32774"
+    },
+    {
       "featured": false,
       "first_author": false,
       "authors": "A. Munk, S. Cerri, V. Nersesjan, et al. (including C. Kang)",
@@ -36,15 +56,15 @@
       "authors": "K. Amador, S. Jeong, C. Kang, D. A. Martinez, V. Vigneshwaran, N. D. Forkert",
       "year": "2026",
       "title": "Residual-Encoder nnU-Net with Small-Component Filtering for Multi-Site Stroke Lesion Segmentation in T1-weighted MRI",
-      "journal": "Stroke and Neurovascular Diseases Workshop on Imaging and Treatment Challenges (ISLES 2026)",
+      "journal": "MICCAI 2026, SWITCH+ Workshop, Ischemic Stroke Lesion Segmentation Challenge (ISLES)",
       "pages": "",
-      "url": ""
+      "url": "https://papers.miccai.org/miccai-2026-sat/ISLES_030.html"
     },
     {
       "featured": false,
       "first_author": false,
       "authors": "E. A. M. Stanley, R. Y. Tsang, H. Gillett, R. Souza, V. Vigneshwaran, C. Kang, et al.",
-      "year": "2025",
+      "year": "2026",
       "title": "Connecting algorithmic fairness and fair outcomes in a sociotechnical simulation case study of AI-assisted healthcare",
       "journal": "Nature Communications",
       "pages": "17 (1), 788",
@@ -118,7 +138,7 @@
       "title": "Visual Functions Are Associated with Biomarker Changes in Alzheimer's Disease",
       "journal": "Journal of Alzheimer's Disease",
       "pages": "99 (2), 623-637",
-      "url": "https://link.springer.com/article/10.1007/s12120-024-01180-4"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38669529/"
     },
     {
       "featured": false,
